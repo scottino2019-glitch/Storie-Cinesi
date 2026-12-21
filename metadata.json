@@ -1,0 +1,7 @@
+{
+  "name": "Storie Cinesi con Ruby Pinyin",
+  "description": "Crea e ascolta storie in cinese con pinyin ruby in HTML, immagini, traduzione e sintesi vocale Google.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
